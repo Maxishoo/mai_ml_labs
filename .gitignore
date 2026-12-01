@@ -218,3 +218,35 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Локальные файлы ОС
+.DS_Store
+._*
+.AppleDouble/
+Thumbs.db
+Desktop.ini
+
+# Личные настройки редакторов
+.idea/
+.vscode/
+
+# Временные файлы и рабочие папки
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+~$*.docx
+/tmp/
+/temp/
+
+# Локальные настройки и кэш Jupyter и matplotlib
+.jupyter/
+.ipython/
+.jupyter_cache/
+.mplconfig/
+.matplotlib/
+
+# Локальные скрипты запуска и проверки
+/scripts/

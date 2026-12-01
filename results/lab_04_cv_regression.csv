@@ -1,0 +1,6 @@
+Experiment,CV_RMSE,CV_std,Parameters,Change,n_estimators,max_depth,max_features,Add_day,Selected
+Начальные параметры,1415.4270244463696,540.5936975792395,"n_estimators=30, max_depth=5, max_features=all",Исходные признаки и начальные настройки,30,5,all,False,False
+Деревьев: 10,1412.1432605637785,536.7627570438625,"n_estimators=10, max_depth=5, max_features=all",Меняется только число деревьев,10,5,all,False,False
+Деревьев: 60,1421.0059063614071,546.5198930094325,"n_estimators=60, max_depth=5, max_features=all",Меняется только число деревьев,60,5,all,False,False
+Признаки: sqrt,1494.314219651926,566.7438736547439,"n_estimators=10, max_depth=5, max_features=sqrt",Выбор признаков при выбранном числе деревьев,10,5,sqrt,False,False
+Глубина 8,1396.7388785490987,526.8791406021146,"n_estimators=10, max_depth=8, max_features=all",Меняется только глубина при выбранных настройках,10,8,all,False,True

@@ -1,0 +1,6 @@
+Experiment,CV_F1,CV_std,Parameters,Change,n_estimators,max_depth,max_features,Clean_zeros,Selected
+Начальные параметры,0.6138930286471269,0.02690421458081029,"n_estimators=30, max_depth=5, max_features=sqrt",Исходные признаки и начальные настройки,30,5,sqrt,False,False
+Деревьев: 10,0.6005238095238096,0.0422484284348592,"n_estimators=10, max_depth=5, max_features=sqrt",Меняется только число деревьев,10,5,sqrt,False,False
+Деревьев: 60,0.6274072142546719,0.025051161205711922,"n_estimators=60, max_depth=5, max_features=sqrt",Меняется только число деревьев,60,5,sqrt,False,False
+Признаки: all,0.6383905419932948,0.019395726659991144,"n_estimators=60, max_depth=5, max_features=all",Выбор признаков при выбранном числе деревьев,60,5,all,False,False
+Нули как пропуски,0.6563047181302576,0.004522271742002957,"n_estimators=60, max_depth=5, max_features=all",Обработка неправильных нулей при выбранных настройках,60,5,all,True,True
